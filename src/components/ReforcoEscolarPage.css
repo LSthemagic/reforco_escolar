@@ -1,0 +1,146 @@
+
+
+/* Estilos gerais */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+/* Container principal da landing page */
+.landing-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Cabeçalho */
+.header {
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.header h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.header h2 {
+  color: #3498db;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 10px 0 0;
+}
+
+/* Conteúdo Principal */
+.main-content {
+  padding: 30px 0;
+}
+
+.info-section {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.info-card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h3 {
+  color: #3498db;
+  margin-top: 0;
+  border-bottom: 1px solid #bdc3c7;
+  padding-bottom: 10px;
+}
+
+.info-card p {
+  margin: 5px 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Seção de Localização */
+.location-section h3 {
+  font-size: 1.2rem;
+  color: #2c3e50;
+}
+
+.location-section p {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Rodapé e CTA (Call to Action) */
+.footer {
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.footer h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.4rem;
+}
+
+.whatsapp-button {
+  display: inline-block;
+  background-color: #25d366;
+  color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-button:hover {
+  background-color: #128c7e;
+  transform: scale(1.05);
+}
+
+.whatsapp-number {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Media Query para responsividade em telas menores */
+@media (max-width: 768px) {
+  .info-section {
+    flex-direction: column;
+  }
+
+  .landing-container {
+    margin: 20px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header h2 {
+    font-size: 1.2rem;
+  }
+}
